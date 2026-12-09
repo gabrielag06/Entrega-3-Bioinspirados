@@ -1,0 +1,6 @@
+Instancia,Clientes n,Capacidad Q,Demanda total,K minimo,Distancia,BKS
+CMT1,50,160,777,5,real,524.61
+CMT2,75,140,1364,10,real,835.26
+CMT12,100,200,1810,10,real,819.56
+CMT11,120,200,1375,7,real,1042.11
+X-n280-k17,279,192,3233,17,redondeada,33503.0
